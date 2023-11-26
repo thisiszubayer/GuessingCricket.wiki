@@ -1,4 +1,4 @@
-# **__[Guessing Cricket](https://thisiszubayer.github.io/guessingcricket)__*
+# *__[Guessing Cricket](https://thisiszubayer.github.io/guessingcricket)__*
 
 ![Guessing Cricket](https://i.imgur.com/yH8Hk9I.png)                           
 [![Download Guessing Cricket](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/guessing-cricket/files/latest/download)
